@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "name": "awesome-ai-plugins",
   "version": "1.0.0",
-  "last_updated": "2026-12-24",
+  "last_updated": "2026-12-25",
   "total": 2612,
   "platforms": [
     "codex",
@@ -20905,8 +20905,12 @@
       "description": "A collection of 234 Claude Code skills installable as a plugin marketplace, covering memory, verification gates, retrospectives, and session handoff workflows",
       "category": "Development & Workflow",
       "source": "awesome-ai-plugins",
-      "installation_url": "https://github.com/tonydzi/second-brain-starter-kit#readme",
-      "commercial_candidate": false
+      "commercial_candidate": false,
+      "install_url": "https://raw.githubusercontent.com/tonydzi/second-brain-starter-kit/HEAD/.claude-plugin/plugin.json",
+      "platform": "claude-code",
+      "ecosystems": [
+        "claude-code"
+      ]
     },
     {
       "name": "security-mcp",

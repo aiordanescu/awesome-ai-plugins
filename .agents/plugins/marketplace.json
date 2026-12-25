@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "source": "awesome-ai-plugins",
-  "last_updated": "2026-12-24",
+  "last_updated": "2026-12-25",
   "plugins": [
     {
       "name": "Registry Broker",
@@ -22300,10 +22300,14 @@
       "description": "A collection of 234 Claude Code skills installable as a plugin marketplace, covering memory, verification gates, retrospectives, and session handoff workflows",
       "category": "Development & Workflow",
       "source": "awesome-ai-plugins",
+      "platform": "claude-code",
+      "ecosystems": [
+        "claude-code"
+      ],
       "owner": "tonydzi",
       "repo": "second-brain-starter-kit",
       "url": "https://github.com/tonydzi/second-brain-starter-kit",
-      "installation_url": "https://github.com/tonydzi/second-brain-starter-kit#readme",
+      "install_url": "https://raw.githubusercontent.com/tonydzi/second-brain-starter-kit/HEAD/.claude-plugin/plugin.json",
       "commercial_candidate": false
     },
     {
